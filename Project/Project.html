@@ -1,0 +1,295 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta http-equiv="X-UA-Compatible" content="IE=edge">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <script src="https://ajax.googleapis.com/ajax/libs/jquery/3.7.1/jquery.min.js"></script>
+    <script src="https://maxcdn.bootstrapcdn.com/bootstrap/3.4.1/js/bootstrap.min.js"></script>
+    
+    <title>YzAnime</title>
+    <link rel="stylesheet"
+    href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css">
+    <link rel="stylesheet" href="style2.css">
+    <link rel="stylesheet" href="https://unpkg.com/swiper/swiper-bundle.min.css"/>
+    <style>
+
+        .affix-bottom{
+            position:absolute;
+            width: 100%;
+        }
+        .affix{
+            top:0;
+            width: 100%;
+            z-index: 99;
+        }
+     </style>
+</head>
+<body>
+    <!-- Nav -->
+     <header>
+        <a href="#" class="logo">
+            <i class='bx bxs-movie'></i>Anime
+        </a>
+        <div class="bx bx-menu" id="menu-icon"></div>
+
+        <ul class="navbar data-spy="affix" data-offset-top="100"">
+            <li><a href="#home" class="home-active">Home</a></li>
+            <li><a href="#anime">Coming Soon</a></li>
+            <li><a href="#popular">Popular</a></li>
+            <li><a href="#">More ▼</a>
+            <ul class="dropdown">
+                <li><a href="login.html">&#128477;Login</a></li>
+                <li><a href="faq.html">&#128506; FAQ</a></li>
+            </ul>
+        </li>
+        
+        <a href="register.html" class="btn">Register</a>
+     </header>
+     <!-- Home -->
+      <section class="home swiper" id="home">
+        <div class="swiper-wrapper">
+            <div class="swiper-slide conatiner">
+                <img src="img2/kn.jpg">
+                <div class="home-text">
+                   <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><br> <span>The SpongeBob Movie:</span>
+                    <h1>Sponge on the Run</h1>
+                    <a href="#" class="btn">Watch now</a>
+                    <a href="#" class="play">
+                        <i class='bx bx-play'></i>
+                    </a>
+                </div>
+            </div>
+
+                <div class="swiper-slide conatiner">
+                    <img src="img2/swm.jpg">
+                    <div class="home-text">
+                        <br><br><br><br><br><br><br><br><br><br><br><br><br><br>
+                        <br><br><br><br><br><span>Doraemon:</span>
+                        <h1>Stand by Me Doraemon 2</h1>
+                        <a href="#" class="btn">Watch now</a>
+                        <a href="#" class="play">
+                            <i class='bx bx-play'></i>
+                        </a>
+                    </div>
+                </div>
+
+                <div class="swiper-slide conatiner">
+                    <img src="img2/蜡笔小新剧场版-6.jpg">
+                    <div class="home-text">
+                        <br><br><br><br><br><br><br><br><br><br><br><br><br><br><br><span>New Dimension! Crayon Shinchan the movie:</span>
+                        <h1>Battle of Supernatural Powers ~Flying Sushi~</h1>
+                        <a href="#" class="btn">Watch now</a>
+                        <a href="#" class="play">
+                            <i class='bx bx-play'></i>
+                        </a>
+                    </div>
+                </div>
+        </div>
+
+        <div class="swiper-pagination"></div>
+      </section>
+
+      <!--Anime-->
+      <section class="anime" id="anime">
+        <h2 class="heading">coming soon</h2>
+      <!--Container-->
+        <div class="anime-container">
+            <div class="box">
+            <div class="box-img">
+                <img src="img2/drm2.jpeg">
+            </div>
+            <h3>Stand by Me Doraemon 2</h3>
+            <span>1h 36m | Family/Sci-fi</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/drm1.jpeg">
+            </div>
+            <h3>Nobita's Sky Utopia</h3>
+            <span>1h 47m | Adventure/Sci-fi</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/drm2.jpg">
+            </div>
+            <h3>Nobita's Earth Symphony</h3>
+            <span>1h 55m | Adventure/Musical</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry1.jpg">
+            </div>
+            <h3>Powers Flying Sushi</h3>
+            <span>1h 34m | Animation/Comedy</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry2.jpg">
+            </div>
+            <h3>Mononoke Ninja Chinpuden</h3>
+            <span>1h 40m | Action/Animation</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry3.jpg">
+            </div>
+            <h3>The Flowers of Tenkazu Academy</h3>
+            <span>1h 44m | Mystery/Thriller</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/spon1.jpg">
+            </div>
+            <h3>Sponge on the Run</h3>
+            <span>1h 23m | Family/Adventure</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/spon2.jpg">
+            </div>
+            <h3>Sponge Out of Water</h3>
+            <span>1h 32m | Family/Comedy</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/konan1.jpeg">
+            </div>
+            <h3>Black Iron Submarine</h3>
+            <span>1h 49m | Mystery/Action</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/konan2.jpg">
+            </div>
+            <h3>The Bride of Halloween</h3>
+            <span>1h 51m | Mystery/Crime</span>
+        </div>
+        </div>
+
+      </section>
+
+      <section class="popular" id="popular">
+        <h2 class="heading">Popular Anime</h2>
+      <!--Container-->
+        <div class="anime-container">
+            <div class="box">
+            <div class="box-img">
+                <img src="img2/drm2.jpeg">
+            </div>
+            <h3>Stand by Me Doraemon 2</h3>
+            <span>1h 36m | Family/Sci-fi</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/drm1.jpeg">
+            </div>
+            <h3>Nobita's Sky Utopia</h3>
+            <span>1h 47m | Adventure/Sci-fi</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/drm2.jpg">
+            </div>
+            <h3>Nobita's Earth Symphony</h3>
+            <span>1h 55m | Adventure/Musical</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry1.jpg">
+            </div>
+            <h3>Powers Flying Sushi</h3>
+            <span>1h 34m | Animation/Comedy</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry2.jpg">
+            </div>
+            <h3>Mononoke Ninja Chinpuden</h3>
+            <span>1h 40m | Action/Animation</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/cry3.jpg">
+            </div>
+            <h3>The Flowers of Tenkazu Academy</h3>
+            <span>1h 44m | Mystery/Thriller</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/spon1.jpg">
+            </div>
+            <h3>Sponge on the Run</h3>
+            <span>1h 23m | Family/Adventure</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/spon2.jpg">
+            </div>
+            <h3>Sponge Out of Water</h3>
+            <span>1h 32m | Family/Comedy</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/konan1.jpeg">
+            </div>
+            <h3>Black Iron Submarine</h3>
+            <span>1h 49m | Mystery/Action</span>
+        </div>
+
+        <div class="box">
+            <div class="box-img">
+                <img src="img2/konan2.jpg">
+            </div>
+            <h3>The Bride of Halloween</h3>
+            <span>1h 51m | Mystery/Crime</span>
+        </div>
+        </div>
+
+      </section>
+
+      <section class="newsletter" id="newsletter">
+        <h2>Subcribe To Get <br>Newsletter</h2>
+        <form action="">
+            <input type="email" class="email" placeholder=" Enter Email..." required>
+            <input type="submit" value="Subcribe" class="btn">
+        </form>
+      </section>
+      <section class="footer">
+        <a href="#" class="logo">
+            <i class='bx bxs-movie'></i> Anime
+        </a>
+        <div class="social">
+            <a href="#"><i class='bx bxl-facebook'></i></a>
+            <a href="#"><i class='bx bxl-twitter'></i></a>
+            <a href="#"><i class='bx bxl-instagram'></i></a>
+            <a href="#"><i class='bx bxl-tiktok'></i></a>
+        </div>
+      </section>
+
+      <div class="copyright">
+        <p>&#169; YzPower All Right Reserved.</p>
+      </div>
+      
+      <script src="https://unpkg.com/swiper/swiper-bundle.min.js"></script>
+      <script src="main2.js"></script>
+</body>
+</html>
